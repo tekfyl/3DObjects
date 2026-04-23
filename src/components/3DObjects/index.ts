@@ -1,0 +1,9 @@
+// Export all 3D object components
+export { Box } from './Box'
+export { Sphere } from './Sphere'
+export { Cylinder } from './Cylinder'
+export { Torus } from './Torus'
+export { Cone } from './Cone'
+export { Octahedron } from './Octahedron'
+export { Tetrahedron } from './Tetrahedron'
+export { TorusKnot } from './TorusKnot'
